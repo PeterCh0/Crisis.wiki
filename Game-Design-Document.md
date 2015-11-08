@@ -8,7 +8,7 @@ The player must maneuver around the arena, avoid enemy attacks, destroy enemies,
 
 
 ## Mechanics
-The player will be on a static arena, with enemies constantly spawning based on a spawning algorithm. The player earns points for staying alive and more points for destroying enemies and picking up drops that give points from the ground. As game progresses, there will be skill tree to spend points to upgrade stats or abilities. As higher scores are earned, the player will unlock more types of classes and weapons.
+The player will be on a static arena, with enemies constantly spawning based on a spawning algorithm. The player earns points for staying alive and more points for destroying enemies and picking up drops that give points from the ground. As the game progresses, the player can spend points on a skill tree to upgrade stats or abilities. As higher scores are earned, the player will unlock more types of classes and weapons.
 
 **Health and Shields**
 
